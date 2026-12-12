@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreshDairy - Pure Milk</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7fbff;
+    color: #263445;
+}
+
+header {
+    background: #164e80;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin: 0;
+}
+
+nav {
+    background: #dceeff;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #164e80;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+section {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 25px;
+}
+
+h2 {
+    color: #164e80;
+    font-size: 27px;
+}
+
+p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.product {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: 1px solid #dceeff;
+}
+
+.price {
+    color: #16804a;
+    font-weight: bold;
+}
+
+footer {
+    background: #164e80;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>FreshDairy</h1>
+    <p>Pure Milk, Healthy Life</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#products">Our Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to FreshDairy</h2>
+    <p>
+        FreshDairy brings fresh and quality dairy products
+        to your home. We believe that good health begins
+        with pure and nutritious milk.
+    </p>
+    <p>
+        Our mission is to provide quality milk products
+        that make every family healthier and happier.
+    </p>
+</section>
+
+<section id="about">
+    <h2>About Our Company</h2>
+    <p>
+        FreshDairy is a dairy company focused on delivering
+        fresh milk and dairy products to customers.
+    </p>
+    <p>
+        We focus on quality, hygiene and customer satisfaction.
+        Every product is handled with care.
+    </p>
+</section>
+
+<section id="products">
+    <h2>Our Milk Products</h2>
+
+    <div class="product">
+        <h3>Full Cream Milk</h3>
+        <p>Rich and creamy milk for your daily nutrition.</p>
+        <p class="price">Price: ₹70 per litre</p>
+    </div>
+
+    <div class="product">
+        <h3>Toned Milk</h3>
+        <p>Light and nutritious milk for everyday consumption.</p>
+        <p class="price">Price: ₹60 per litre</p>
+    </div>
+
+    <div class="product">
+        <h3>Double Toned Milk</h3>
+        <p>A lighter milk option for your daily routine.</p>
+        <p class="price">Price: ₹50 per litre</p>
+    </div>
+
+    <div class="product">
+        <h3>Organic Milk</h3>
+        <p>Milk sourced from farms following organic practices.</p>
+        <p class="price">Price: ₹80 per litre</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Company: FreshDairy</p>
+    <p>Email: freshdairy@example.com</p>
+    <p>Phone: +91 9876543210</p>
+    <p>Address: New Delhi, India</p>
+</section>
+
+<footer>
+    <p>FreshDairy - Pure Milk, Healthy Life</p>
+    <p>Copyright 2026 FreshDairy. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
